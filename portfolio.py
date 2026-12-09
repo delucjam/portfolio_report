@@ -24,9 +24,5 @@ def get_raw_data(response):
 
 
 
-thing = get_market_data(symbol='IBM', apikey='GNFFTHXIZ6KPEIUC')
-nextthing = get_raw_data(thing)
-
-
 
 
