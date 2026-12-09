@@ -15,4 +15,4 @@ def test_get_market_response_text(requests_mock):
     url = 'https://www.alphavantage.co/query?'
     requests_mock.get(url, text= mock_text)
     response = portfolio.get_market_data('IBM', 'GNFFTHXIZ6KPEIUC')
-    assert response.text != mock_text
+    assert response.text == mock_text
