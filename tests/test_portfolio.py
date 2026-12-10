@@ -7,7 +7,7 @@ mock_text = ('symbol,open,high,low,price,volume,latestDay,previousClose,change,c
 
 mock_values = {'symbol': 'IBM', 'units': '10', 'cost': '3', 'latest_price': '6'}
 mock_reader_dict = {'symbol': 'IBM', 'units': '10', 'cost': '3', 'latest_price': '6', 'book_value': 30.0,
-                    'market_value': '60.0', 'gain_loss': '30.0', 'change': '1.0'}
+                    'market_value': 60.0, 'gain_loss': 30.0, 'change': 1.0}
 
 url = 'https://www.alphavantage.co/query?'
 
