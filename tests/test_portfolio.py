@@ -8,8 +8,8 @@ mock_text = ('symbol,open,high,low,price,volume,latestDay,previousClose,change,c
 mock_values = {'symbol': 'IBM', 'units': '10', 'cost': '3', 'latest_price': '6'}
 mock_reader_dict = {'symbol': 'IBM', 'units': '10', 'cost': '3', 'latest_price': '6', 'book_value': 30.0,
                     'market_value': 60.0, 'gain_loss': 30.0, 'change': 1.0}
-mock_file = ('symbol,units,cost,latest_price,book_value,market_value,gain_loss,change,'
-             'IBM,6903671,286.1900,283.5900,1975761603.49,1957812058.8899999,-17949544.600000143,-0.009084873685314025')
+mock_file = ('symbol,units,cost,latest_price,book_value,market_value,gain_loss,change\n'
+             'IBM,10,3,6,30.0,60.0,30.0,1.0\n')
 
 url = 'https://www.alphavantage.co/query?'
 
