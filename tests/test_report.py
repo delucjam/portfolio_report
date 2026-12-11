@@ -1,6 +1,6 @@
 #test_report.py
 
-import report
+from src.portfolio_report_delucjam import report
 
 mock_values = {'symbol': 'IBM', 'units': '10', 'cost': '3', 'latest_price': '6'}
 mock_reader_dict = {'symbol': 'IBM', 'units': '10', 'cost': '3', 'latest_price': '6', 'book_value': 30.0,

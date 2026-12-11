@@ -1,6 +1,6 @@
 #test_portfolio.py
 
-import portfolio
+from src.portfolio_report_delucjam import portfolio
 
 mock_text = ('symbol,open,high,low,price,volume,latestDay,previousClose,change,changePercent\n'
              'IBM,5,7,4,6,10,2026-12-07,3,-2.5300,-0.9349%')
